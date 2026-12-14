@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjan Fitness Gym | Strength, Conditioning &amp; Personal Training in Arjan, Dubai</title>
+  <meta name="description" content="Arjan Fitness Gym at 367M+7HF - Al Barsha South Third - Arjan - Dubai - United Arab Emirates. Strength & free weights, conditioning & HIIT, and personal coaching memberships in Arjan, Dubai." />
+  <meta name="keywords" content="Arjan Fitness Gym, Gym in Arjan Dubai, Al Barsha South Third Gym, Strength Training Arjan, HIIT & Conditioning Dubai, Personal Trainer Arjan" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Arjan Fitness Gym | Peak Performance Training in Arjan, Dubai" />
+  <meta property="og:description" content="Strength & free weights, high-energy HIIT conditioning, and flexible memberships in Al Barsha South Third - Arjan - Dubai." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_AE" />
+
+  <!-- Local SEO JSON-LD HealthClub Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthClub",
+    "name": "Arjan Fitness Gym",
+    "description": "High-performance gym and fitness facility offering strength & free weights, conditioning & HIIT, and personal coaching memberships in Arjan (Al Barsha South Third), Dubai.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "367M+7HF - Al Barsha South Third",
+      "addressLocality": "Arjan",
+      "addressRegion": "Dubai",
+      "addressCountry": "AE"
+    },
+    "areaServed": "Arjan, Al Barsha South Third, Dubai, United Arab Emirates",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Strength & Free Weights Zone", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Conditioning & HIIT Turf", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Personal Coaching & Body Composition", "value": true }
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- Google Fonts: Inter & Barlow Condensed -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Barlow Condensed', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: {
+              950: '#0b0d12',
+              900: '#11141d',
+              800: '#181c28',
+              700: '#23293a',
+            },
+            crimson: {
+              400: '#fb7185',
+              500: '#f43f5e',
+              600: '#e11d48',
+              700: '#be123c',
+            },
+            amberGlow: {
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 3D Perspective & Depth Layering */
+    .perspective-stage {
+      perspective: 1250px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+      will-change: transform;
+    }
+
+    .tilt-layer-mid {
+      transform: translateZ(24px);
+    }
+
+    .tilt-layer-top {
+      transform: translateZ(46px);
+    }
+
+    /* Glassmorphic Obsidian Card */
+    .glass-obsidian {
+      background: rgba(24, 28, 40, 0.68);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    /* Ambient Crimson & Amber Glow Orbs */
+    .crimson-orb {
+      background: radial-gradient(circle at 50% 50%, rgba(225, 29, 72, 0.22), rgba(11, 13, 18, 0) 70%);
+    }
+
+    .amber-orb {
+      background: radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.16), rgba(11, 13, 18, 0) 70%);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-obsidian-950 text-slate-100 font-sans antialiased selection:bg-crimson-600 selection:text-white overflow-x-hidden">
+
+  <!-- Ambient Background Depth -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 -right-28 w-[560px] h-[560px] rounded-full crimson-orb"></div>
+    <div class="absolute top-1/2 -left-44 w-[500px] h-[500px] rounded-full amber-orb"></div>
+  </div>
+
+  <!-- 1. Sticky Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-obsidian-950/88 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5 gap-3">
+        <!-- Exact Business Name & Emblem -->
+        <a href="#" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-crimson-600 via-rose-600 to-amberGlow-500 flex items-center justify-center shadow-lg shadow-crimson-600/30 shrink-0 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <span class="block text-base sm:text-lg font-extrabold tracking-tight text-white truncate">
+              Arjan Fitness Gym
+            </span>
+            <span class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-amberGlow-400 truncate">
+              Al Barsha South Third • Arjan, Dubai
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300 shrink-0" aria-label="Primary Navigation">
+          <a href="#gym-floor-programs" class="hover:text-amberGlow-400 transition-colors">Gym Floor &amp; Programs</a>
+          <a href="#memberships" class="hover:text-amberGlow-400 transition-colors">Memberships</a>
+          <a href="#arjan-dubai" class="hover:text-amberGlow-400 transition-colors">Arjan Dubai</a>
+          <a href="#get-started" class="hover:text-amberGlow-400 transition-colors">Get Started</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="#get-started" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-crimson-600 to-amberGlow-500 text-white font-extrabold text-xs sm:text-sm shadow-lg shadow-crimson-600/30 hover:brightness-110 active:scale-[0.98] transition-all">
+            <span>Book a Visit</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-obsidian-800 border border-white/10 text-slate-200 hover:text-amberGlow-400 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-white/10 space-y-2">
+        <a href="#gym-floor-programs" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-amberGlow-400">Gym Floor &amp; Programs</a>
+        <a href="#memberships" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-amberGlow-400">Memberships</a>
+        <a href="#arjan-dubai" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-amberGlow-400">Arjan Dubai</a>
+        <a href="#get-started" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-amberGlow-400">Get Started</a>
+        <a href="#get-started" class="block text-center mt-2 px-4 py-3 rounded-xl bg-gradient-to-r from-crimson-600 to-amberGlow-500 text-white font-extrabold text-sm">
+          Book a Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- 2. Hero Section with 3D-Layered Gym Showcase Card -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Left Hero Copy -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-obsidian text-xs sm:text-sm font-bold text-amberGlow-300">
+              <span class="w-2 h-2 rounded-full bg-crimson-500 animate-ping"></span>
+              <span>Al Barsha South Third • Arjan • Dubai, UAE</span>
+            </div>
+
+            <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight text-white leading-[1.02]">
+              Train Harder. Build Real Strength in <span class="text-transparent bg-clip-text bg-gradient-to-r from-crimson-500 via-rose-500 to-amberGlow-400">Arjan, Dubai.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+              Located in <strong class="text-white font-semibold">Arjan (Al Barsha South Third), Dubai</strong>, <strong class="text-white font-semibold">Arjan Fitness Gym</strong> combines heavy-duty strength equipment, high-energy HIIT conditioning zones, and dedicated coaching built for every fitness level.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="#get-started" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-crimson-600 to-amberGlow-500 text-white font-extrabold text-base shadow-xl shadow-crimson-600/30 hover:brightness-110 active:scale-[0.99] transition-all">
+                <span>Book a Free Gym Visit</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#gym-floor-programs" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl glass-obsidian text-white font-bold text-base hover:border-amberGlow-400/50 transition-all">
+                <span>Explore Training Zones</span>
+              </a>
+            </div>
+
+            <!-- Facility & Performance Metrics -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl">
+              <div>
+                <p class="font-display text-3xl sm:text-4xl font-extrabold text-white">5:30 AM</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Early Open to Midnight</p>
+              </div>
+              <div>
+                <p class="font-display text-3xl sm:text-4xl font-extrabold text-crimson-500">3 ZONES</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Strength, Turf &amp; Cardio</p>
+              </div>
+              <div>
+                <p class="font-display text-3xl sm:text-4xl font-extrabold text-amberGlow-400">1-ON-1</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Certified Dubai Coaches</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 3D-Layered Peak Performance Gym Showcase Card -->
+          <div class="lg:col-span-5 perspective-stage reveal">
+            <div class="tilt-card relative rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-obsidian-800 via-obsidian-900 to-obsidian-950 border border-crimson-500/30 shadow-2xl shadow-black/80">
+              
+              <!-- Top Floating 3D Layer -->
+              <div class="tilt-layer-top flex items-center justify-between gap-3 mb-6">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-crimson-600/20 border border-crimson-500/40 text-crimson-400 text-xs font-extrabold uppercase tracking-wider">
+                  Peak Performance Club
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-amberGlow-500/15 border border-amberGlow-400/30 text-amberGlow-300 text-xs font-bold">
+                  Arjan • Dubai
+                </span>
+              </div>
+
+              <!-- Mid 3D Floating High-Contrast Showcase Card -->
+              <div class="tilt-layer-mid rounded-2xl bg-slate-50 text-obsidian-950 p-5 sm:p-6 shadow-2xl">
+                <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+                  <div>
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-crimson-600">Arjan Training Floor</p>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold uppercase text-obsidian-950 mt-0.5">All-Access Performance Pass</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-obsidian-950 text-amberGlow-400 flex items-center justify-center shrink-0 shadow-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Layered Floor Highlights -->
+                <div class="space-y-3 my-4">
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-obsidian-950">Olympic Racks &amp; Plate-Loaded Zone</p>
+                      <p class="text-xs text-slate-600">Calibrated plates, heavy dumbbells &amp; lifting platforms</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-rose-100 text-crimson-700">Iron Zone</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-obsidian-950">Functional Sprint Turf &amp; HIIT</p>
+                      <p class="text-xs text-slate-600">Prowler sleds, kettlebells, assault bikes &amp; rowers</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800">High Output</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-obsidian-950">Body Assessment &amp; Goal Plan</p>
+                      <p class="text-xs text-slate-600">Complimentary orientation session on your first visit</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-obsidian-900 text-amberGlow-300">Included</span>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex items-center justify-between text-xs font-bold text-slate-600">
+                  <span>Al Barsha South Third • Arjan</span>
+                  <a href="#get-started" class="text-crimson-600 hover:text-crimson-700 underline underline-offset-4">Claim Tour &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Base Layer Footer Strip -->
+              <div class="mt-5 flex items-center justify-between text-xs text-slate-400 px-1">
+                <span>No Crowded Waiting Lines</span>
+                <span class="text-amberGlow-400 font-bold">Flexible Monthly &amp; Annual Plans</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Training Grid: Strength & Free Weights, Conditioning & HIIT, Coaching & Memberships -->
+    <section id="gym-floor-programs" class="py-16 sm:py-24 border-t border-white/10 bg-obsidian-900/65">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-amberGlow-400">Gym Floor &amp; Programs</span>
+          <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white mt-2">
+            Built for Strength, Stamina &amp; Real Progress
+          </h2>
+          <p class="text-slate-300 mt-3 text-base sm:text-lg">
+            Every square foot of <strong class="text-white">Arjan Fitness Gym</strong> is designed for serious training—whether you are lifting heavy, conditioning for endurance, or transforming with a coach.
+          </p>
+        </div>
+
+        <!-- 3-Column 3D Tilt Training Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-stage">
+          
+          <!-- Program 1: Strength & Free Weights -->
+          <article class="tilt-card reveal rounded-3xl glass-obsidian p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-600 to-rose-700 text-white flex items-center justify-center shadow-lg shadow-crimson-600/25 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-crimson-400">Hypertrophy &amp; Power</span>
+              <h3 class="font-display text-2xl sm:text-3xl font-extrabold uppercase text-white mt-1">Strength &amp; Free Weights</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Dedicated squat racks, deadlift platforms, full dumbbell racks up to 60 kg, and biomechanical pin- and plate-loaded machines for targeted muscle growth.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+                  <span>Competition-grade barbells &amp; calibrated bumper plates</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+                  <span>Dual cable crossovers &amp; isolation stations</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+                  <span>Spacious lifting bays with shock-absorbing flooring</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#get-started" class="inline-flex items-center gap-2 text-sm font-extrabold text-amberGlow-400 hover:text-amberGlow-300 transition-colors">
+                <span>Train in the Strength Zone</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 2: Conditioning & HIIT -->
+          <article class="tilt-card reveal rounded-3xl glass-obsidian p-7 sm:p-8 shadow-2xl border-2 border-crimson-500/50 flex flex-col justify-between relative">
+            <div class="tilt-layer-top absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-crimson-600 to-amberGlow-500 text-white text-xs font-extrabold uppercase tracking-wider shadow-md">
+              High Intensity
+            </div>
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amberGlow-400 to-amberGlow-600 text-obsidian-950 flex items-center justify-center shadow-lg shadow-amberGlow-500/25 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-amberGlow-400">Metabolic Burn &amp; Agility</span>
+              <h3 class="font-display text-2xl sm:text-3xl font-extrabold uppercase text-white mt-1">Conditioning &amp; HIIT</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Push your cardiovascular engine on our indoor sprint turf equipped with weighted sleds, SkiErgs, Concept2 rowers, battle ropes, and plyo rigs.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-amberGlow-400"></span>
+                  <span>Prowler sled tracks, kettlebells &amp; slam balls</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-amberGlow-400"></span>
+                  <span>Assault air bikes, curved treadmills &amp; stair climbers</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-amberGlow-400"></span>
+                  <span>Small-group metabolic circuits &amp; athletic conditioning</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#get-started" class="inline-flex items-center gap-2 text-sm font-extrabold text-amberGlow-400 hover:text-amberGlow-300 transition-colors">
+                <span>Join Conditioning Sessions</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 3: Coaching & Memberships -->
+          <article id="memberships" class="tilt-card reveal rounded-3xl glass-obsidian p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-600 to-rose-700 text-white flex items-center justify-center shadow-lg shadow-crimson-600/25 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-crimson-400">Guided Transformations</span>
+              <h3 class="font-display text-2xl sm:text-3xl font-extrabold uppercase text-white mt-1">Coaching &amp; Memberships</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Straightforward monthly, quarterly, and annual gym memberships—plus 1-on-1 personal training packages tailored to fat loss, muscle gain, or athletic performance.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+                  <span>1-on-1 personal coaching &amp; custom workout programming</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+                  <span>Progress tracking, mobility check-ins &amp; nutrition guidance</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+                  <span>Flexible open-gym access with zero hidden fees</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#get-started" class="inline-flex items-center gap-2 text-sm font-extrabold text-amberGlow-400 hover:text-amberGlow-300 transition-colors">
+                <span>View Membership Options</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Convenient Arjan, Dubai Location & Facility Highlights -->
+    <section id="arjan-dubai" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl glass-obsidian p-8 sm:p-12 lg:p-14 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-amberGlow-500/20 border border-amberGlow-400/35 text-amberGlow-300 text-xs font-extrabold uppercase tracking-wider">
+                Arjan • Al Barsha South Third • Dubai
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold uppercase text-white leading-tight">
+                Your Neighborhood Performance Hub in Arjan, Dubai
+              </h2>
+              <p class="text-slate-300 text-base leading-relaxed">
+                Conveniently positioned at <strong class="text-white">367M+7HF - Al Barsha South Third - Arjan - Dubai</strong>, <strong class="text-white">Arjan Fitness Gym</strong> saves you the commute across town—giving Arjan, Motor City, and Al Barsha South residents immediate access to elite training equipment.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-amberGlow-400 font-extrabold text-sm">Minutes From Home</p>
+                  <p class="text-xs text-slate-300 mt-1">Easy access from Umm Suqeim St, Hessa St, and all Arjan residential buildings.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-crimson-400 font-extrabold text-sm">Modern Locker &amp; Shower Suites</p>
+                  <p class="text-xs text-slate-300 mt-1">Clean, climate-controlled changing rooms so you can train before or after work.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-crimson-400 font-extrabold text-sm">Supportive Training Culture</p>
+                  <p class="text-xs text-slate-300 mt-1">Welcoming atmosphere for beginners, dedicated lifters, and weekend athletes alike.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-amberGlow-400 font-extrabold text-sm">Extended Daily Hours</p>
+                  <p class="text-xs text-slate-300 mt-1">Train early morning or late evening on a schedule that fits your Dubai routine.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Facility Schedule & Quick Access Card -->
+            <div class="lg:col-span-6">
+              <div class="rounded-2xl bg-obsidian-950/90 border border-white/10 p-6 sm:p-8 space-y-6">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <h3 class="font-display text-2xl font-extrabold uppercase text-white">Club Hours &amp; Access</h3>
+                    <p class="text-xs text-slate-400 mt-0.5">367M+7HF - Al Barsha South Third - Arjan - Dubai</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-extrabold">Open 7 Days</span>
+                </div>
+
+                <div class="space-y-3.5 text-sm">
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 border border-white/5">
+                    <span class="font-bold text-white">Monday – Friday</span>
+                    <span class="font-extrabold text-amberGlow-400">5:30 AM – 12:00 AM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 border border-white/5">
+                    <span class="font-bold text-white">Saturday &amp; Sunday</span>
+                    <span class="font-extrabold text-amberGlow-400">7:00 AM – 11:00 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 border border-white/5">
+                    <span class="font-bold text-white">Personal Training &amp; Assessments</span>
+                    <span class="font-extrabold text-crimson-400">By Appointment</span>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-gradient-to-r from-crimson-600/20 to-amberGlow-500/15 border border-crimson-500/30 flex items-center justify-between gap-4">
+                  <p class="text-xs sm:text-sm text-slate-200 font-semibold">
+                    Want to tour the gym floor before joining?
+                  </p>
+                  <a href="#get-started" class="shrink-0 px-4 py-2 rounded-xl bg-crimson-600 text-white font-extrabold text-xs hover:bg-crimson-500 transition-colors">
+                    Book Visit
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Membership / Visit Inquiry Form -->
+    <section id="get-started" class="py-16 sm:py-24 border-t border-white/10 bg-obsidian-900/55">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Location & Direct Club Info -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-amberGlow-400">Get Started Today</span>
+            <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white leading-tight">
+              Book a Visit or Request Membership Rates
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Drop by <strong class="text-white">Arjan Fitness Gym</strong> or reserve your complimentary club tour and goal consultation below. Our front desk in Arjan will follow up promptly.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <div class="flex items-start gap-4 p-4 rounded-2xl glass-obsidian">
+                <div class="w-11 h-11 rounded-xl bg-crimson-600/20 border border-crimson-500/35 text-crimson-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-extrabold text-white">Gym Location</h3>
+                  <p class="text-sm text-slate-300 mt-0.5">
+                    367M+7HF - Al Barsha South Third - Arjan - Dubai - United Arab Emirates
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl glass-obsidian">
+                <div class="w-11 h-11 rounded-xl bg-amberGlow-500/20 border border-amberGlow-400/35 text-amberGlow-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-extrabold text-white">Complimentary First Tour</h3>
+                  <p class="text-sm text-slate-300 mt-0.5">
+                    Walk the gym floor, meet our trainers, and pick a membership plan tailored to your goals.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Form Card -->
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-slate-50 text-obsidian-950 p-6 sm:p-10 shadow-2xl border border-white">
+              
+              <form id="arjan-gym-form" class="space-y-5" novalidate>
+                <div class="border-b border-slate-200 pb-4">
+                  <h3 class="font-display text-3xl font-extrabold uppercase text-obsidian-950">Reserve Your Visit or Membership Info</h3>
+                  <p class="text-sm text-slate-500 mt-1">Enter your details below and our Arjan team will confirm your visit right away.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="member-name" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                    <input type="text" id="member-name" name="memberName" required placeholder="e.g. Rashid Al Nuaimi" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600" />
+                  </div>
+                  <div>
+                    <label for="member-phone" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="member-phone" name="memberPhone" required placeholder="e.g. +971 55 282 8695" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="training-goal" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Training Goal</label>
+                    <select id="training-goal" name="trainingGoal" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600">
+                      <option value="Strength & Muscle Building">Strength &amp; Muscle Building</option>
+                      <option value="Fat Loss & HIIT Conditioning">Fat Loss &amp; HIIT Conditioning</option>
+                      <option value="1-on-1 Personal Coaching">1-on-1 Personal Coaching</option>
+                      <option value="General Fitness & Open Gym Access">General Fitness &amp; Open Gym Access</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="preferred-time" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Time</label>
+                    <select id="preferred-time" name="preferredTime" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600">
+                      <option value="Morning (6:00 AM – 11:00 AM)">Morning (6:00 AM – 11:00 AM)</option>
+                      <option value="Afternoon (12:00 PM – 4:00 PM)">Afternoon (12:00 PM – 4:00 PM)</option>
+                      <option value="Evening (5:00 PM – 9:00 PM)">Evening (5:00 PM – 9:00 PM)</option>
+                      <option value="Late Night (9:00 PM – 12:00 AM)">Late Night (9:00 PM – 12:00 AM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Inline Validation Message -->
+                <p id="gym-error-msg" class="hidden text-xs font-bold text-red-600 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                  Please enter your full name and phone/WhatsApp number so our Arjan Fitness Gym team can reach you.
+                </p>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-crimson-600 to-amberGlow-500 hover:brightness-105 text-white font-black text-base shadow-lg shadow-crimson-600/25 transition-all active:scale-[0.99]">
+                  Book Visit / Request Membership Info
+                </button>
+              </form>
+
+              <!-- Instant Confirmation Feedback State -->
+              <div id="gym-confirmation" class="hidden py-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto shadow-sm">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="space-y-2">
+                  <span class="inline-block px-3.5 py-1 rounded-full bg-rose-100 text-crimson-700 text-xs font-extrabold uppercase tracking-wider">
+                    Visit Confirmed • Arjan, Dubai
+                  </span>
+                  <h3 class="font-display text-3xl font-extrabold uppercase text-obsidian-950">You're All Set, <span id="confirmed-member-name">Athlete</span>!</h3>
+                  <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                    Your inquiry for <strong id="confirmed-training-goal" class="text-obsidian-950">Strength &amp; Muscle Building</strong> (<span id="confirmed-preferred-time" class="font-semibold text-obsidian-950">Morning</span>) has been logged at <strong class="text-obsidian-950">Arjan Fitness Gym</strong>. Our team in Arjan will message you shortly!
+                  </p>
+                </div>
+                <div class="pt-2">
+                  <button id="gym-reset-btn" type="button" class="px-6 py-3 rounded-xl bg-obsidian-950 text-white text-sm font-extrabold hover:bg-obsidian-800 transition-colors">
+                    Submit Another Request
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer with Exact Address & Single-Line Credit -->
+  <footer class="border-t border-white/10 bg-obsidian-950 pt-12 pb-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-display text-2xl font-extrabold uppercase text-white tracking-tight">Arjan Fitness Gym</span>
+          <p class="text-sm text-slate-400 mt-1.5">
+            367M+7HF - Al Barsha South Third - Arjan - Dubai - United Arab Emirates
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-sm font-semibold text-slate-300">
+          <a href="#gym-floor-programs" class="hover:text-amberGlow-400 transition-colors">Gym Floor &amp; Programs</a>
+          <a href="#memberships" class="hover:text-amberGlow-400 transition-colors">Memberships</a>
+          <a href="#arjan-dubai" class="hover:text-amberGlow-400 transition-colors">Arjan Dubai</a>
+          <a href="#get-started" class="hover:text-amberGlow-400 transition-colors">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Bottom-Most Line Containing ONLY Designed by OneC Infinity -->
+      <div class="pt-6 text-center text-xs font-medium text-slate-400">
+        Designed by OneC Infinity
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts: Mobile Menu, 3D Perspective Tilt, Scroll Reveal, and Form Confirmation -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Interactive 3D Perspective Card Tilt on Hover
+      const tiltCards = document.querySelectorAll('.tilt-card');
+      tiltCards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          const rotateX = ((y - centerY) / centerY) * -5;
+          const rotateY = ((x - centerX) / centerX) * 5;
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+
+      // 3. Smooth Scroll Reveal Observer
+      const revealItems = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealItems.forEach(item => revealObserver.observe(item));
+
+      // 4. Interactive Membership / Visit Inquiry Form
+      const gymForm = document.getElementById('arjan-gym-form');
+      const gymConfirmation = document.getElementById('gym-confirmation');
+      const gymErrorMsg = document.getElementById('gym-error-msg');
+      const confirmedMemberName = document.getElementById('confirmed-member-name');
+      const confirmedTrainingGoal = document.getElementById('confirmed-training-goal');
+      const confirmedPreferredTime = document.getElementById('confirmed-preferred-time');
+      const gymResetBtn = document.getElementById('gym-reset-btn');
+
+      if (gymForm && gymConfirmation) {
+        gymForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameVal = document.getElementById('member-name').value.trim();
+          const phoneVal = document.getElementById('member-phone').value.trim();
+          const goalVal = document.getElementById('training-goal').value;
+          const timeVal = document.getElementById('preferred-time').value;
+
+          if (!nameVal || !phoneVal) {
+            gymErrorMsg.classList.remove('hidden');
+            return;
+          }
+
+          gymErrorMsg.classList.add('hidden');
+          confirmedMemberName.textContent = nameVal;
+          confirmedTrainingGoal.textContent = goalVal;
+          confirmedPreferredTime.textContent = timeVal;
+
+          gymForm.classList.add('hidden');
+          gymConfirmation.classList.remove('hidden');
+        });
+      }
+
+      if (gymResetBtn && gymForm && gymConfirmation) {
+        gymResetBtn.addEventListener('click', () => {
+          gymForm.reset();
+          gymConfirmation.classList.add('hidden');
+          gymForm.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
